@@ -8,7 +8,13 @@ seguindo o Diagrama de Classes do documento *Gestão de Academia* (IFMT – Camp
 
 📄 Documentação (Diagrama de Classes e DER): [`docs/Gestao_de_Academia.pdf`](docs/Gestao_de_Academia.pdf)
 
-## ▶️ Abrir o site direto pelo GitHub
+## 🌐 Ver o site
+
+**Demonstração online (abre direto):** https://lucasisraelfmm-creator.github.io/gestao-academia/
+
+A demonstração mostra todas as telas com dados de exemplo, mas não salva cadastros (o GitHub Pages não roda Python).
+
+**Versão completa, com CRUD funcionando, direto pelo GitHub:**
 
 [![Abrir no GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/lucasisraelfmm-creator/gestao-academia?quickstart=1)
 
