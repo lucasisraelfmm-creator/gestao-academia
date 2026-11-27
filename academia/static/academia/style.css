@@ -1,0 +1,213 @@
+/* ===== IronFit - Gestão de Academia ===== */
+:root {
+  --fundo: #0f1115;
+  --painel: #181b22;
+  --painel-2: #1f232c;
+  --borda: #2a2f3a;
+  --texto: #e8eaef;
+  --texto-2: #9aa1ae;
+  --destaque: #c6f432;      /* verde-limão */
+  --destaque-escuro: #a3cc1f;
+  --perigo: #ff5d5d;
+  --aviso: #ffb547;
+  --raio: 12px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  display: flex;
+  min-height: 100vh;
+  font-size: 15px;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* ---------- Menu lateral ---------- */
+.sidebar {
+  width: 250px;
+  background: var(--painel);
+  border-right: 1px solid var(--borda);
+  padding: 28px 16px;
+  position: fixed;
+  top: 0; bottom: 0; left: 0;
+  overflow-y: auto;
+}
+.logo {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 40px;
+  letter-spacing: 2px;
+  padding-left: 12px;
+  line-height: 1;
+}
+.logo span { color: var(--destaque); }
+.logo-sub { color: var(--texto-2); font-size: 12px; padding-left: 12px; margin: 4px 0 20px; text-transform: uppercase; letter-spacing: 1.5px; }
+.menu-grupo {
+  color: var(--texto-2);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin: 18px 12px 6px;
+}
+.menu-item {
+  display: block;
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: var(--texto-2);
+  font-weight: 500;
+  font-size: 14px;
+  transition: .15s;
+}
+.menu-item:hover { background: var(--painel-2); color: var(--texto); }
+.menu-item.ativo { background: var(--destaque); color: #111; font-weight: 700; }
+
+/* ---------- Conteúdo ---------- */
+.conteudo {
+  margin-left: 250px;
+  padding: 36px 44px;
+  flex: 1;
+  max-width: 1400px;
+}
+footer { margin-top: 48px; color: var(--texto-2); font-size: 12px; text-align: center; }
+
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 28px;
+  gap: 16px;
+}
+h1 { font-family: "Bebas Neue", sans-serif; font-size: 46px; letter-spacing: 1px; font-weight: 400; line-height: 1; }
+h2 { font-size: 16px; font-weight: 700; }
+.subtitulo { color: var(--texto-2); margin-top: 6px; }
+.voltar { color: var(--texto-2); font-size: 14px; display: inline-block; margin-bottom: 8px; }
+.voltar:hover { color: var(--destaque); }
+
+/* ---------- Botões ---------- */
+.btn {
+  display: inline-block;
+  background: var(--destaque);
+  color: #111;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: .15s;
+}
+.btn:hover { background: var(--destaque-escuro); }
+.btn-sec { background: var(--painel-2); color: var(--texto); border: 1px solid var(--borda); }
+.btn-sec:hover { background: var(--borda); }
+.btn.perigo { background: var(--perigo); color: #fff; }
+
+.btn-mini {
+  font-size: 12px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--borda);
+  color: var(--texto-2);
+}
+.btn-mini:hover { border-color: var(--destaque); color: var(--destaque); }
+.btn-mini.perigo:hover { border-color: var(--perigo); color: var(--perigo); }
+
+/* ---------- Cards do painel ---------- */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.card {
+  background: var(--painel);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 20px;
+}
+.card strong { display: block; font-family: "Bebas Neue", sans-serif; font-size: 40px; font-weight: 400; margin-top: 6px; }
+.card-rotulo { color: var(--texto-2); font-size: 13px; }
+.card.destaque { background: var(--destaque); color: #111; border-color: var(--destaque); }
+.card.destaque .card-rotulo { color: #333; }
+.card.alerta-card strong { color: var(--aviso); }
+
+.duas-colunas { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.painel-box { background: var(--painel); border: 1px solid var(--borda); border-radius: var(--raio); padding: 22px; }
+.box-topo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.box-topo a { color: var(--destaque); font-size: 13px; }
+.lista-simples { list-style: none; }
+.lista-simples li { padding: 12px 0; border-bottom: 1px solid var(--borda); display: flex; flex-direction: column; gap: 3px; }
+.lista-simples li:last-child { border-bottom: none; }
+.lista-simples span { color: var(--texto-2); font-size: 13px; }
+
+/* ---------- Busca e tabela ---------- */
+.busca { display: flex; gap: 10px; margin-bottom: 18px; align-items: center; }
+.busca input { flex: 1; max-width: 420px; }
+.link-limpar { color: var(--texto-2); font-size: 13px; text-decoration: underline; }
+
+.tabela-box { background: var(--painel); border: 1px solid var(--borda); border-radius: var(--raio); overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 13px 16px; text-align: left; border-bottom: 1px solid var(--borda); white-space: nowrap; }
+th { color: var(--texto-2); font-size: 12px; text-transform: uppercase; letter-spacing: 1px; font-weight: 600; background: var(--painel-2); }
+tbody tr:hover { background: var(--painel-2); }
+tbody tr:last-child td { border-bottom: none; }
+td.id { color: var(--texto-2); }
+.acoes { text-align: right; }
+.acoes .btn-mini { margin-left: 4px; }
+.vazio { color: var(--texto-2); text-align: center; padding: 30px; }
+
+/* ---------- Formulários ---------- */
+input, select, textarea {
+  width: 100%;
+  background: var(--painel-2);
+  border: 1px solid var(--borda);
+  color: var(--texto);
+  padding: 11px 13px;
+  border-radius: 9px;
+  font-family: inherit;
+  font-size: 14px;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--destaque); }
+input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--destaque); }
+::-webkit-calendar-picker-indicator { filter: invert(1); }
+
+.formulario { background: var(--painel); border: 1px solid var(--borda); border-radius: var(--raio); padding: 28px; max-width: 860px; }
+.campos { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 22px; }
+.campo { display: flex; flex-direction: column; gap: 7px; }
+.campo label { font-size: 13px; font-weight: 600; color: var(--texto-2); }
+.campo small { color: var(--texto-2); font-size: 12px; }
+.campo small.erro { color: var(--perigo); }
+.campo.com-erro input, .campo.com-erro select { border-color: var(--perigo); }
+.campo-check { flex-direction: row-reverse; justify-content: flex-end; align-items: center; }
+.form-acoes { margin-top: 26px; display: flex; gap: 10px; }
+
+/* ---------- Alertas ---------- */
+.alerta { padding: 13px 18px; border-radius: 10px; margin-bottom: 20px; font-weight: 500; }
+.alerta-success { background: rgba(198, 244, 50, .12); color: var(--destaque); border: 1px solid rgba(198, 244, 50, .3); }
+.alerta-error { background: rgba(255, 93, 93, .12); color: var(--perigo); border: 1px solid rgba(255, 93, 93, .3); }
+
+.confirmar { background: var(--painel); border: 1px solid var(--borda); border-radius: var(--raio); padding: 36px; max-width: 520px; }
+.confirmar p { color: var(--texto-2); margin: 14px 0 24px; }
+.confirmar form { display: flex; gap: 10px; }
+
+/* ---------- Celular ---------- */
+@media (max-width: 860px) {
+  body { flex-direction: column; }
+  .sidebar { position: static; width: 100%; }
+  .conteudo { margin-left: 0; padding: 24px 18px; }
+  .campos, .duas-colunas { grid-template-columns: 1fr; }
+  .topo { flex-direction: column; align-items: flex-start; }
+}
+
+/* ---------- Lista de checkboxes (Turma x Equipamento) ---------- */
+.campo ul, .campo div[id] { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.campo ul label, .campo div[id] label {
+  display: flex; align-items: center; gap: 8px; color: var(--texto);
+  background: var(--painel-2); border: 1px solid var(--borda);
+  padding: 8px 12px; border-radius: 9px; font-weight: 500; cursor: pointer;
+}
+.campo ul input[type="checkbox"], .campo div[id] input[type="checkbox"] { width: 16px; height: 16px; }
+.campo-largo { grid-column: 1 / -1; }

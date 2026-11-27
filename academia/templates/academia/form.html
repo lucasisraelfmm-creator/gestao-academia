@@ -1,0 +1,29 @@
+{% extends "academia/base.html" %}
+{% block titulo %}{{ titulo }}{% endblock %}
+{% block conteudo %}
+<header class="topo">
+  <div>
+    <a href="{% url 'listar' slug %}" class="voltar">← {{ voltar }}</a>
+    <h1>{{ cfg.icone }} {{ titulo|capfirst }}</h1>
+  </div>
+</header>
+
+<form method="post" class="formulario" novalidate>
+  {% csrf_token %}
+  {% if form.non_field_errors %}<div class="alerta alerta-error">{{ form.non_field_errors }}</div>{% endif %}
+  <div class="campos">
+    {% for campo in form %}
+      <div class="campo {% if campo.errors %}com-erro{% endif %} {% if campo.widget_type == 'checkbox' %}campo-check{% elif campo.widget_type == 'checkboxselectmultiple' %}campo-largo{% endif %}">
+        <label for="{{ campo.id_for_label }}">{{ campo.label }}{% if campo.field.required %} *{% endif %}</label>
+        {{ campo }}
+        {% if campo.help_text %}<small>{{ campo.help_text }}</small>{% endif %}
+        {% for erro in campo.errors %}<small class="erro">{{ erro }}</small>{% endfor %}
+      </div>
+    {% endfor %}
+  </div>
+  <div class="form-acoes">
+    <button type="submit" class="btn">Salvar</button>
+    <a href="{% url 'listar' slug %}" class="btn btn-sec">Cancelar</a>
+  </div>
+</form>
+{% endblock %}

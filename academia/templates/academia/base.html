@@ -1,0 +1,38 @@
+{% load static %}<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block titulo %}Gestão de Academia{% endblock %} | IronFit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'academia/style.css' %}">
+</head>
+<body>
+  <aside class="sidebar">
+    <a href="{% url 'painel' %}" class="logo">IRON<span>FIT</span></a>
+    <p class="logo-sub">Gestão de Academia</p>
+    <nav>
+      <a href="{% url 'painel' %}" class="menu-item {% if not slug %}ativo{% endif %}">📊 Painel</a>
+      {% for grupo, itens in menu_grupos.items %}
+        <p class="menu-grupo">{{ grupo }}</p>
+        {% for item in itens %}
+          <a href="{% url 'listar' item.slug %}" class="menu-item {% if slug == item.slug %}ativo{% endif %}">{{ item.icone }} {{ item.nome }}</a>
+        {% endfor %}
+      {% endfor %}
+      <p class="menu-grupo">Sistema</p>
+      <a href="/admin/" class="menu-item">🔐 Admin Django</a>
+    </nav>
+  </aside>
+
+  <main class="conteudo">
+    {% if messages %}
+      {% for msg in messages %}
+        <div class="alerta alerta-{{ msg.tags }}">{{ msg }}</div>
+      {% endfor %}
+    {% endif %}
+    {% block conteudo %}{% endblock %}
+    <footer>IFMT Campus Várzea Grande · Gestão de Academia · Python + Django</footer>
+  </main>
+</body>
+</html>
