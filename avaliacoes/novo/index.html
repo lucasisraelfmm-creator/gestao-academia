@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastrar avaliação física | IronFit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/gestao-academia/static/academia/style.css">
+<style>
+.demo-banner{background:rgba(198,244,50,.1);border:1px solid rgba(198,244,50,.35);color:#e8eaef;
+padding:12px 16px;border-radius:10px;margin-bottom:22px;font-size:14px}
+.demo-banner a{color:#c6f432;text-decoration:underline}
+</style></head>
+<body>
+  <aside class="sidebar">
+    <a href="/gestao-academia/" class="logo">IRON<span>FIT</span></a>
+    <p class="logo-sub">Gestão de Academia</p>
+    <nav>
+      <a href="/gestao-academia/" class="menu-item ">📊 Painel</a>
+      
+        <p class="menu-grupo">Alunos</p>
+        
+          <a href="/gestao-academia/alunos/" class="menu-item ">🧍 Alunos</a>
+        
+          <a href="/gestao-academia/enderecos/" class="menu-item ">🏠 Endereços</a>
+        
+          <a href="/gestao-academia/avaliacoes/" class="menu-item ativo">📏 Avaliações físicas</a>
+        
+      
+        <p class="menu-grupo">Financeiro</p>
+        
+          <a href="/gestao-academia/planos/" class="menu-item ">📋 Planos</a>
+        
+          <a href="/gestao-academia/matriculas/" class="menu-item ">📝 Matrículas</a>
+        
+          <a href="/gestao-academia/pagamentos/" class="menu-item ">💰 Pagamentos</a>
+        
+      
+        <p class="menu-grupo">Aulas</p>
+        
+          <a href="/gestao-academia/modalidades/" class="menu-item ">🏷️ Modalidades</a>
+        
+          <a href="/gestao-academia/turmas/" class="menu-item ">👥 Turmas</a>
+        
+          <a href="/gestao-academia/horarios/" class="menu-item ">🕒 Horários</a>
+        
+          <a href="/gestao-academia/aulas/" class="menu-item ">🤸 Aulas</a>
+        
+          <a href="/gestao-academia/presencas/" class="menu-item ">✅ Presenças</a>
+        
+      
+        <p class="menu-grupo">Equipe</p>
+        
+          <a href="/gestao-academia/cargos/" class="menu-item ">🎖️ Cargos</a>
+        
+          <a href="/gestao-academia/funcionarios/" class="menu-item ">🧑‍💼 Funcionários</a>
+        
+          <a href="/gestao-academia/instrutores/" class="menu-item ">🏋️ Instrutores</a>
+        
+      
+        <p class="menu-grupo">Estrutura</p>
+        
+          <a href="/gestao-academia/equipamentos/" class="menu-item ">⚙️ Equipamentos</a>
+        
+      
+      
+      
+    </nav>
+  </aside>
+
+  <main class="conteudo"><div class="demo-banner">🔎 <strong>Versão de demonstração</strong> no GitHub Pages: navegue por todas as telas. Para cadastrar, editar e excluir de verdade, rode o projeto Django (<a href="https://github.com/lucasisraelfmm-creator/gestao-academia" target="_blank">ver código no GitHub</a>).</div>
+    
+    
+<header class="topo">
+  <div>
+    <a href="/gestao-academia/avaliacoes/" class="voltar">← Avaliações físicas</a>
+    <h1>📏 Cadastrar avaliação física</h1>
+  </div>
+</header>
+
+<form method="post" class="formulario" novalidate>
+  
+  
+  <div class="campos">
+    
+      <div class="campo  ">
+        <label for="id_aluno">Aluno *</label>
+        <select name="aluno" required id="id_aluno">
+  <option value="" selected>Selecione...</option>
+
+  <option value="1">Bruno Costa</option>
+
+  <option value="5">Gabriel Martins</option>
+
+  <option value="4">Larissa Pereira</option>
+
+  <option value="2">Mariana Silva</option>
+
+  <option value="3">Pedro Santos</option>
+
+</select>
+        
+        
+      </div>
+    
+      <div class="campo  ">
+        <label for="id_instrutor">Instrutor *</label>
+        <select name="instrutor" required id="id_instrutor">
+  <option value="" selected>Selecione...</option>
+
+  <option value="1">Carlos Mendes</option>
+
+  <option value="2">Juliana Rocha</option>
+
+  <option value="3">Rafael Lima</option>
+
+</select>
+        
+        
+      </div>
+    
+      <div class="campo  ">
+        <label for="id_data_avaliacao">Data da avaliação *</label>
+        <input type="date" name="data_avaliacao" required id="id_data_avaliacao">
+        
+        
+      </div>
+    
+      <div class="campo  ">
+        <label for="id_peso">Peso (kg) *</label>
+        <input type="number" name="peso" step="0.01" required id="id_peso">
+        
+        
+      </div>
+    
+      <div class="campo  ">
+        <label for="id_altura">Altura (m) *</label>
+        <input type="number" name="altura" step="0.01" required id="id_altura">
+        
+        
+      </div>
+    
+  </div>
+  <div class="form-acoes">
+    <button type="submit" class="btn">Salvar</button>
+    <a href="/gestao-academia/avaliacoes/" class="btn btn-sec">Cancelar</a>
+  </div>
+</form>
+
+    <footer>IFMT Campus Várzea Grande · Gestão de Academia · Python + Django</footer>
+  </main>
+<script>
+document.querySelectorAll("form").forEach(function(f){
+  if (f.classList.contains("busca")) {
+    f.addEventListener("submit", function(e){
+      e.preventDefault();
+      var q = (f.querySelector("input[name=q]").value || "").toLowerCase();
+      document.querySelectorAll("tbody tr").forEach(function(tr){
+        tr.style.display = tr.textContent.toLowerCase().indexOf(q) >= 0 ? "" : "none";
+      });
+    });
+    return;
+  }
+  f.addEventListener("submit", function(e){
+    e.preventDefault();
+    var a = document.createElement("div");
+    a.className = "alerta alerta-success";
+    a.textContent = "Demonstração: nesta versão do GitHub Pages os dados não são salvos. Rode o projeto Django para usar o CRUD completo.";
+    var c = document.querySelector(".conteudo");
+    c.insertBefore(a, c.children[1]);
+    window.scrollTo(0, 0);
+  });
+});
+</script></body>
+</html>

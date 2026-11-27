@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel | IronFit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/gestao-academia/static/academia/style.css">
+<style>
+.demo-banner{background:rgba(198,244,50,.1);border:1px solid rgba(198,244,50,.35);color:#e8eaef;
+padding:12px 16px;border-radius:10px;margin-bottom:22px;font-size:14px}
+.demo-banner a{color:#c6f432;text-decoration:underline}
+</style></head>
+<body>
+  <aside class="sidebar">
+    <a href="/gestao-academia/" class="logo">IRON<span>FIT</span></a>
+    <p class="logo-sub">Gestão de Academia</p>
+    <nav>
+      <a href="/gestao-academia/" class="menu-item ativo">📊 Painel</a>
+      
+        <p class="menu-grupo">Alunos</p>
+        
+          <a href="/gestao-academia/alunos/" class="menu-item ">🧍 Alunos</a>
+        
+          <a href="/gestao-academia/enderecos/" class="menu-item ">🏠 Endereços</a>
+        
+          <a href="/gestao-academia/avaliacoes/" class="menu-item ">📏 Avaliações físicas</a>
+        
+      
+        <p class="menu-grupo">Financeiro</p>
+        
+          <a href="/gestao-academia/planos/" class="menu-item ">📋 Planos</a>
+        
+          <a href="/gestao-academia/matriculas/" class="menu-item ">📝 Matrículas</a>
+        
+          <a href="/gestao-academia/pagamentos/" class="menu-item ">💰 Pagamentos</a>
+        
+      
+        <p class="menu-grupo">Aulas</p>
+        
+          <a href="/gestao-academia/modalidades/" class="menu-item ">🏷️ Modalidades</a>
+        
+          <a href="/gestao-academia/turmas/" class="menu-item ">👥 Turmas</a>
+        
+          <a href="/gestao-academia/horarios/" class="menu-item ">🕒 Horários</a>
+        
+          <a href="/gestao-academia/aulas/" class="menu-item ">🤸 Aulas</a>
+        
+          <a href="/gestao-academia/presencas/" class="menu-item ">✅ Presenças</a>
+        
+      
+        <p class="menu-grupo">Equipe</p>
+        
+          <a href="/gestao-academia/cargos/" class="menu-item ">🎖️ Cargos</a>
+        
+          <a href="/gestao-academia/funcionarios/" class="menu-item ">🧑‍💼 Funcionários</a>
+        
+          <a href="/gestao-academia/instrutores/" class="menu-item ">🏋️ Instrutores</a>
+        
+      
+        <p class="menu-grupo">Estrutura</p>
+        
+          <a href="/gestao-academia/equipamentos/" class="menu-item ">⚙️ Equipamentos</a>
+        
+      
+      
+      
+    </nav>
+  </aside>
+
+  <main class="conteudo"><div class="demo-banner">🔎 <strong>Versão de demonstração</strong> no GitHub Pages: navegue por todas as telas. Para cadastrar, editar e excluir de verdade, rode o projeto Django (<a href="https://github.com/lucasisraelfmm-creator/gestao-academia" target="_blank">ver código no GitHub</a>).</div>
+    
+    
+<header class="topo">
+  <div>
+    <h1>Painel</h1>
+    <p class="subtitulo">Visão geral da academia hoje</p>
+  </div>
+  <a href="/gestao-academia/alunos/novo/" class="btn">+ Novo aluno</a>
+</header>
+
+<section class="cards">
+  <div class="card destaque">
+    <span class="card-rotulo">Alunos</span>
+    <strong>5</strong>
+  </div>
+  <div class="card">
+    <span class="card-rotulo">Matrículas ativas</span>
+    <strong>5</strong>
+  </div>
+  <div class="card">
+    <span class="card-rotulo">Receita do mês</span>
+    <strong>R$ 354,60</strong>
+  </div>
+  <div class="card">
+    <span class="card-rotulo">Instrutores</span>
+    <strong>3</strong>
+  </div>
+  <div class="card">
+    <span class="card-rotulo">Turmas</span>
+    <strong>4</strong>
+  </div>
+  <div class="card">
+    <span class="card-rotulo">Presenças hoje</span>
+    <strong>4</strong>
+  </div>
+  <div class="card alerta-card">
+    <span class="card-rotulo">Pagamentos pendentes</span>
+    <strong>1</strong>
+  </div>
+  <div class="card alerta-card">
+    <span class="card-rotulo">Equip. em manutenção</span>
+    <strong>1</strong>
+  </div>
+</section>
+
+<section class="duas-colunas">
+  <div class="painel-box">
+    <div class="box-topo"><h2>Grade de horários</h2><a href="/gestao-academia/horarios/">ver todos →</a></div>
+    <ul class="lista-simples">
+      
+        <li><strong>Cross Avançado</strong><span>Quarta-feira · 19:00–20:00 · Rafael Lima</span></li>
+      
+        <li><strong>Musculação Iniciantes</strong><span>Quinta-feira · 09:00–10:00 · Carlos Mendes</span></li>
+      
+        <li><strong>Spinning Manhã</strong><span>Segunda-feira · 07:00–08:00 · Juliana Rocha</span></li>
+      
+        <li><strong>Funcional Noite</strong><span>Terça-feira · 18:30–19:30 · Juliana Rocha</span></li>
+      
+    </ul>
+  </div>
+  <div class="painel-box">
+    <div class="box-topo"><h2>Próximas aulas</h2><a href="/gestao-academia/aulas/">ver todas →</a></div>
+    <ul class="lista-simples">
+      
+        <li><strong>Cross Avançado</strong><span>28/11/2026 · 19:00 · Agendada</span></li>
+      
+        <li><strong>Musculação Iniciantes</strong><span>29/11/2026 · 09:00 · Agendada</span></li>
+      
+        <li><strong>Spinning Manhã</strong><span>04/12/2026 · 07:00 · Agendada</span></li>
+      
+    </ul>
+  </div>
+</section>
+
+    <footer>IFMT Campus Várzea Grande · Gestão de Academia · Python + Django</footer>
+  </main>
+<script>
+document.querySelectorAll("form").forEach(function(f){
+  if (f.classList.contains("busca")) {
+    f.addEventListener("submit", function(e){
+      e.preventDefault();
+      var q = (f.querySelector("input[name=q]").value || "").toLowerCase();
+      document.querySelectorAll("tbody tr").forEach(function(tr){
+        tr.style.display = tr.textContent.toLowerCase().indexOf(q) >= 0 ? "" : "none";
+      });
+    });
+    return;
+  }
+  f.addEventListener("submit", function(e){
+    e.preventDefault();
+    var a = document.createElement("div");
+    a.className = "alerta alerta-success";
+    a.textContent = "Demonstração: nesta versão do GitHub Pages os dados não são salvos. Rode o projeto Django para usar o CRUD completo.";
+    var c = document.querySelector(".conteudo");
+    c.insertBefore(a, c.children[1]);
+    window.scrollTo(0, 0);
+  });
+});
+</script></body>
+</html>
