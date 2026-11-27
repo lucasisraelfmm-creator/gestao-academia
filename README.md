@@ -8,6 +8,14 @@ seguindo o Diagrama de Classes do documento *Gestão de Academia* (IFMT – Camp
 
 📄 Documentação (Diagrama de Classes e DER): [`docs/Gestao_de_Academia.pdf`](docs/Gestao_de_Academia.pdf)
 
+## ▶️ Abrir o site direto pelo GitHub
+
+[![Abrir no GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/lucasisraelfmm-creator/gestao-academia?quickstart=1)
+
+Clique no botão acima (precisa estar logado no GitHub). O GitHub liga o site na nuvem,
+instala tudo sozinho e abre o sistema no navegador em 1 a 2 minutos, já com dados de exemplo.
+Se a aba do site não abrir sozinha, vá na aba **PORTAS** e clique no 🌐 da porta 8000.
+
 ## As 15 entidades (Diagrama de Classes)
 
 | # | Classe | Relacionamentos |

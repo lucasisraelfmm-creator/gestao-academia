@@ -25,7 +25,10 @@ SECRET_KEY = "django-insecure-))0a8@u#nofp)@%a0n^^rp3$-*t0q(4h#mzxp=h+gq!v2%z(4=
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ["localhost", "127.0.0.1", ".app.github.dev"]
+
+# Necessário para os formulários funcionarem no GitHub Codespaces
+CSRF_TRUSTED_ORIGINS = ["https://*.app.github.dev"]
 
 
 # Application definition
